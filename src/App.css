@@ -1,0 +1,115 @@
+.App {
+  text-align: center;
+ 
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+.header-container 
+{
+  display:flex;
+  justify-content: space-between;
+  padding:10px;
+  margin:100px;
+  margin-top: 0px;
+  
+
+}
+
+.header-container:hover {
+cursor:pointer;
+}
+
+.logo-container
+{
+  width:100px;
+  height:100px;
+}
+
+.Nav > ul
+{
+  font-size:24px;
+ display: flex;
+ list-style-type: none;
+
+}
+
+.Nav > ul >li
+{
+ padding: 20px;
+}
+
+.body-container
+{
+  text-align: center;
+  margin-top: 10px;
+}
+
+
+
+
+.input-type
+{
+  padding:20px;
+}
+
+.restaurant-card
+{
+  width:300px;
+  height:300px;
+  margin:100px;
+}
+
+.display {
+  display:flex;
+  flex-wrap:wrap;
+}
+
+
+.restaurant-card:hover {
+  border: 1px solid black;
+  cursor:pointer;
+}
+.swagat-image
+{
+  width:290px;
+  padding:5px;
+}
+
+.text-area
+{
+  margin-top:0px;
+  padding:5px;
+}
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
