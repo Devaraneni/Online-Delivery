@@ -1,13 +1,20 @@
 nav {
     display: none
 }
+body {
+    margin: 0 !important;
+}
 .apple-eats-container {
     padding: 10px 22px;
-    background-color: red;
-    height: 400px;
+    height: 100vh;
     display:flex;
     flex-direction: column;
     text-align: center;
+    background-image: url("https://thumbs.dreamstime.com/b/people-eating-healthy-meals-wooden-table-top-view-food-delivery-people-eating-healthy-meals-wooden-table-food-delivery-160387494.jpg");
+    background-size: cover;  
+    background-position: center;  
+    background-repeat: no-repeat;
+    position: relative;
     .header-container {
     display: flex;
     justify-content: flex-end;
@@ -36,10 +43,14 @@ nav {
     flex-direction: column;
     align-items: center;
     gap: 10px; 
-    margin-top: 130px;  
+    margin-top: 40vh;  
     .header-title {
-        font-size: 17px;
+        font-size: 19px;
         font-weight: bold;
+        color: white;
+    }
+    .sub-header {
+        font-size: 14px;
         color: white;
     }
     .input-details {
@@ -69,3 +80,66 @@ nav {
     width: 100%;
 }
 }
+.body-content {
+    height: 100vh;
+    background-image: url("https://t4.ftcdn.net/jpg/03/94/73/73/360_F_394737308_A5IJf7vijvkGWCsiCcNI1kAGWoa5g54h.jpg");
+    background-size: cover;  
+    background-position: center;  
+    background-repeat: no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .content-info {
+        display: flex;
+        flex-direction: column;
+        margin-left: 450px;
+        .content-display {
+            font-size: 40px;
+            font-weight: bold;
+            color:red;
+        }
+        .sub-content {
+            font-size: 17px;
+            color:white;
+            width: 450px;
+            margin-top: 20px;
+        }
+        .more-details {
+            border: 1px solid white;
+            border-radius: 10px;
+            height: 80px;
+            width: 600px;
+            margin-top: 100px;
+            padding: 20px;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            .content-details {
+                font-size: 17px;
+                color:white;
+                display: flex;
+                flex-direction: column;
+                gap: 5px;
+                strong {
+                    font-size: 25px;
+                }
+            }
+            img {
+                width: 70px;
+                height: 70px;
+            }
+            .separator {
+                border-left: 1px solid white;
+                height: 60px;
+            } 
+        }
+    }
+}
+.apple-eats-footer {
+    background-color: #000;
+    color: #fff;
+    padding: 20px 40px;
+}
+
+  
